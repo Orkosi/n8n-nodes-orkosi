@@ -1,0 +1,41 @@
+{
+  "name": "n8n-nodes-orkosi",
+  "version": "0.1.0",
+  "description": "n8n community node for Orkosi: products, tasks, social posts and free tools through the Orkosi public API.",
+  "license": "MIT",
+  "homepage": "https://orkosi.com/build-with",
+  "author": {
+    "name": "Orkosi",
+    "url": "https://orkosi.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Orkosi/n8n-nodes-orkosi.git"
+  },
+  "bugs": {
+    "url": "https://orkosi.com/support"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "orkosi",
+    "ai-agents",
+    "automation"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "files": [
+    "credentials",
+    "nodes"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "credentials/OrkosiApi.credentials.js"
+    ],
+    "nodes": [
+      "nodes/Orkosi/Orkosi.node.js"
+    ]
+  }
+}
